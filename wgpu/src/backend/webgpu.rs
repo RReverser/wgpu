@@ -776,7 +776,7 @@ fn map_map_mode(mode: crate::MapMode) -> u32 {
     }
 }
 
-const FEATURES_MAPPING: [(wgt::Features, webgpu_sys::GpuFeatureName); 16] = [
+const FEATURES_MAPPING: [(wgt::Features, webgpu_sys::GpuFeatureName); 17] = [
     (
         wgt::Features::BGRA8UNORM_STORAGE,
         webgpu_sys::GpuFeatureName::Bgra8unormStorage,
@@ -816,6 +816,10 @@ const FEATURES_MAPPING: [(wgt::Features, webgpu_sys::GpuFeatureName); 16] = [
     (
         wgt::Features::SHADER_F16,
         webgpu_sys::GpuFeatureName::ShaderF16,
+    ),
+    (
+        wgt::Features::SUBGROUP,
+        webgpu_sys::GpuFeatureName::Subgroups,
     ),
     (
         wgt::Features::TEXTURE_COMPRESSION_ASTC,

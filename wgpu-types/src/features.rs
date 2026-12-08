@@ -677,10 +677,10 @@ crate::bitflags_array! {
         /// - Vulkan
         /// - DX12
         /// - Metal
+        /// - WebGPU, as its `subgroups` feature
         ///
-        /// The `subgroups` feature has been added to WebGPU, but there may be
-        /// differences between the standard and the `wgpu` implementation,
-        /// so it remains a native-only feature in wgpu for now.
+        /// There may be differences between the WebGPU standard and the
+        /// `wgpu` implementation on native backends.
         /// See <https://github.com/gfx-rs/wgpu/issues/5555>.
         ///
         /// Because it is expected to move to the WebGPU feature set in the
